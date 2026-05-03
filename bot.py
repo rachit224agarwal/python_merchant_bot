@@ -561,7 +561,7 @@ def metadata() -> dict[str, Any]:
         "team_name": TEAM_NAME,
         "team_members": ["Rachit Agarwal"],
         "model": "deterministic-rules-v1",
-        "approach": "FastAPI bot with in-memory context store, deterministic trigger templates, and lightweight reply-state handling",
+        "approach": "Standard-library Python HTTP bot with in-memory context store, deterministic trigger templates, and lightweight reply-state handling",
         "contact_email": CONTACT_EMAIL,
         "version": BOT_VERSION,
         "submitted_at": utc_now_iso(),
